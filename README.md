@@ -12,6 +12,6 @@ I like taking messy physical world data from simulations and sensors to robotics
 ```yaml
 status:
   graduating: April 2027 (GTA, Ontario)
-  currently_building: GitHub analytics tooling & web apps @ Ontario Tech Robotics
+  currently_building: Cloud LLM/agent spend firewall & web apps @ Ontario Tech Robotics
   currently_learning: AWS Cloud & AI Architecture (CLF-C02 / AIF-C01)
   open_to: 2027 New Grad roles (Backend, IoT/Embedded, Applied AI, Solutions)

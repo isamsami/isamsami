@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hey, I'm Sami 👋
 
-<!--
-**isamsami/isamsami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering (IoT) student at Ontario Tech University, building where **embedded hardware, real-time telemetry, and applied AI** meet.
 
-Here are some ideas to get you started:
+I like taking messy physical-world data—from railway simulations and vehicle sensors to robotics kits—and turning it into clean, containerized software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![Email](https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sami.salah@ontariotechu.net)
+
+---
+
+```yaml
+status:
+  graduating: April 2027 (GTA, Ontario)
+  currently_building: GitHub analytics tooling & web apps @ Ontario Tech Robotics
+  currently_learning: AWS Cloud & AI Architecture (CLF-C02 / AIF-C01)
+  open_to: 2027 New Grad roles (Backend, IoT/Embedded, Applied AI, Solutions)

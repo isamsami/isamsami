@@ -2,9 +2,9 @@
 
 Software Engineering (IoT) student at Ontario Tech University, building where **embedded hardware, real-time telemetry, and applied AI** meet.
 
-I like taking messy physical-world data—from railway simulations and vehicle sensors to robotics kits—and turning it into clean, containerized software.
+I like taking messy physical world data from simulations and sensors to robotics kits and turning it into clean, containerized software.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sami-salah/)
 [![Email](https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sami.salah@ontariotechu.net)
 
 ---
